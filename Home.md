@@ -33,6 +33,8 @@ Pages
 
 **Drag and Drop UI**
 
+**Visual State Manager**
+
 **SQLite Database**
 
 **Entity Framework**
