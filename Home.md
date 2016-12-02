@@ -50,4 +50,11 @@ Pages
 
 **Future Features**
 * Colour identification?
-* Localisation?
+* Localization?
+
+
+Project Managment
+
+Feature Branching
+Issue system 
+GitHub Kanban board (Projects sections)
