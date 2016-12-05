@@ -32,6 +32,16 @@ This image shows the Edit button being enabled which in turn allows the user to 
 
 <img src ="https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Edit_Enabled.png" height="473" width="600"/>
 
+## Edit Page
+After the user has doubled tapped an image in edit mode they will be brought to a new page. This page allows the user to update the label the image has or delete the image completely. 
+
+![Edit Page](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Edit_Page.png)
+
+## Localisation
+An extra feature which would not be apparent is that the application has been localised in English and German. Every piece of text in the application has been localised and below you can see an example of the edit page in German.
+
+![German Localisation](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/German_Localisation.png)
+  
 
 #### Main Page 
 
