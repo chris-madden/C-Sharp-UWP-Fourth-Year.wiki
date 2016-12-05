@@ -3,7 +3,9 @@
 This wiki is used to show users how to use some of the features of the app in more detail. It will also describe some of the development of the project such as, how the project was managed throughout development.
 
 ## Main Page
-The image below shows the first page you encounter when you open up the application. It's the page where the user will spend the most time if not all their time. There are 3 main parts to it, on the left, there is the menu and to the right, there is the area where the images are used to communicate. The blue area is the display for the images that are loaded onto the app and the green area is the communication bar where the user drags the images to communicate his or her wants and needs.
+The image below shows the first page you encounter when you open up the application. It's the page where the user will spend the most time if not all their time. There are 3 main parts to it, on the left, there is the menu (red area) and to the right, there is the area where the images are used to communicate. The blue area is the display for the images that are loaded onto the app and the green area is the communication bar where the user drags the images to communicate his or her wants and needs. When the display area has too many images to show on a single page, the user can scroll or swipe to the left and these will show the other images. The size of the images and the labels also adjust to the size of the screen depending on whether the app is being used on a phone, tablet or desktop computer.
+
+![Home Screen](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Home_Screen.png)
 
 
 
