@@ -1,4 +1,6 @@
-Communication Application 
+# Introduction
+
+This wiki is used to show users how to use some of the features of the app in more detail. It will also describe some of the development of the project such as how the project was managed thoughout.
 
 Pages
 
