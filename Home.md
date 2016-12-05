@@ -26,8 +26,11 @@ When the correct pin code has been entered, the user then gains access to the ap
 4. The fourth button allows the user to toggle on or off the edit mode. If edit mode is enabled then the user can double tap any image in the display and they will open a new page where they can update the label or delete the image.
 5. The last button will bring the user the settings page. Here the user can change the pin code or change the number of images that can be dropped into the communication bar (must be between 2 and 4 images).
 
-![Menu bar buttons](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Enter_Pin.png)
+![Menu bar buttons](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Menu_Bar_Opened.png)
 
+This image shows the Edit button being enabled which in turn allows the user to **Double Tap** the image they want to edit.
+
+![Edit mode](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Menu_Bar_Opened.png)
 
 
 #### Main Page 
