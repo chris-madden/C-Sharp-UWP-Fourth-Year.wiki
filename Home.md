@@ -7,6 +7,11 @@ The image below shows the first page you encounter when you open up the applicat
 
 ![Home Screen](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Home_Screen.png)
 
+## Drag & Drop
+To move an image from the display to the communication requires the user to press down on the image and this will allow them to then drag the image. If the image is dragged over the communication bar and then released, the image will be dropped into the communication bar. When more than one image is in the communication bar the newest image added will be placed to the right side of the current images. To remove the images from the communication bar you can simply drag and drop them back into the display.
+
+![Drag & Drop](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Home_Screen.png)
+
 
 
 
