@@ -45,9 +45,3 @@ An extra feature which would not be apparent is that the application has been lo
 ## Other Points
 There is validation on all text boxes and some have different rules to others. If the user does not meet the rule then red text will appear prompting the user about the problem.
   
-
-Project Managment
-
-Feature Branching
-Issue system 
-GitHub Kanban board (Projects sections)
