@@ -1,10 +1,15 @@
 # Introduction
 
-This wiki is used to show users how to use some of the features of the app in more detail. It will also describe some of the development of the project such as how the project was managed thoughout.
+This wiki is used to show users how to use some of the features of the app in more detail. It will also describe some of the development of the project such as, how the project was managed throughout development.
 
-Pages
+## Main Page
+The image below shows the first page you encounter when you open up the application. It's the page where the user will spend the most time if not all their time. There are 3 main parts to it, on the left, there is the menu and to the right, there is the area where the images are used to communicate. The blue area is the display for the images that are loaded onto the app and the green area is the communication bar where the user drags the images to communicate his or her wants and needs.
+
+
+
 
 #### Main Page 
+
 **Features**
  * Side Bar (Hamburger Menu)
  * Content Display 
