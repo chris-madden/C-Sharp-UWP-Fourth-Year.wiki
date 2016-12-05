@@ -10,7 +10,12 @@ The image below shows the first page you encounter when you open up the applicat
 ## Drag & Drop
 To move an image from the display to the communication requires the user to press down on the image and this will allow them to then drag the image. If the image is dragged over the communication bar and then released, the image will be dropped into the communication bar. When more than one image is in the communication bar the newest image added will be placed to the right side of the current images. To remove the images from the communication bar you can simply drag and drop them back into the display.
 
-![Drag & Drop](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Home_Screen.png)
+![Drag & Drop](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Drag_%26_Drop.png)
+
+## Accessing the Menu
+This is an important part of the application as it provides ways to add images to the app. To stop the children who are using the app to accidentally edit or delete images or settings, there is a pin code needed to allow access to the menu. To bring up the pin code box users need to press the "Hamburger Button" at the top of the menu section. The pin code will be displayed in the box and can be changed in the settings if the children are learning how to unlock the menu. 
+
+![Drag & Drop](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Drag_%26_Drop.png)
 
 
 
