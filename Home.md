@@ -15,8 +15,18 @@ To move an image from the display to the communication requires the user to pres
 ## Accessing the Menu
 This is an important part of the application as it provides ways to add images to the app. To stop the children who are using the app to accidentally edit or delete images or settings, there is a pin code needed to allow access to the menu. To bring up the pin code box users need to press the "Hamburger Button" at the top of the menu section. The pin code will be displayed in the box and can be changed in the settings if the children are learning how to unlock the menu. 
 
-![Drag & Drop](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Drag_%26_Drop.png)
+![Pin code box](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Enter_Pin.png)
 
+## Buttons in Menu
+When the correct pin code has been entered, the user then gains access to the applications other functionality. As you can see below there are 5 buttons providing different functionality.
+
+1. The first button opens the file explorer of the device and from here you can select an image that is currently already stored on the device. Selecting an image will then bring the user to a new page where they can choose to give the picture a label and save it or they can discard it if the image is not what they want
+2. The next button below will open up the device's default web browser. From there the user can download images they want to add to the application.
+3. The third button will open the device's camera. The user can take a picture and if they choose to accept it, they will be brought to the page in the application where they can save or discard the image.
+4. The fourth button allows the user to toggle on or off the edit mode. If edit mode is enabled then the user can double tap any image in the display and they will open a new page where they can update the label or delete the image.
+5. The last button will bring the user the settings page. Here the user can change the pin code or change the number of images that can be dropped into the communication bar (must be between 2 and 4 images).
+
+![Menu bar buttons](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Enter_Pin.png)
 
 
 
