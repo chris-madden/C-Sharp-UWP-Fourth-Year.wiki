@@ -41,61 +41,10 @@ After the user has doubled tapped an image in edit mode they will be brought to 
 An extra feature which would not be apparent is that the application has been localised in English and German. Every piece of text in the application has been localised and below you can see an example of the edit page in German.
 
 ![German Localisation](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/German_Localisation.png)
+
+## Other Points
+There is validation on all text boxes and some have different rules to others. If the user does not meet the rule then red text will appear prompting the user about the problem.
   
-
-#### Main Page 
-
-**Features**
- * Side Bar (Hamburger Menu)
- * Content Display 
- * Communication Bar
- * Drag and Drop UI
- * Double Tap Images to enter edit mode
-
-#### Add Image Page
-**Features**
- * Selected image is brought to and displayed for the user 
- * Image can be saved or discarded
- * Label must be given to image here
-
-#### Edit Page
-**Features**
- * Selected image is brought to and displayed for the user
- * Image can be deleted
- * Label of image can be updated
- * User can return to main page without making any changes 
-
-**Databinding - x:Bind**
-
-**Observable Collection**
-
-**MVVM Architecture**
-
-**Templating**
-
-**Drag and Drop UI**
-
-**Visual State Manager**
-
-**SQLite Database**
-
-**Entity Framework**
-
-**Local Storage for images**
-
-**Ways to add image to application**
-* Using file explorer on the device
-* Using device's camera
-* Web browser
-
-**Other Features** 
-* Hamburger Menu
-* Edit Lock 
-
-**Future Features**
-* Colour identification?
-* Localization?
-
 
 Project Managment
 
