@@ -30,7 +30,7 @@ When the correct pin code has been entered, the user then gains access to the ap
 
 This image shows the Edit button being enabled which in turn allows the user to **Double Tap** the image they want to edit.
 
-![Edit mode](https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Menu_Bar_Opened.png)
+<img src ="https://github.com/chris2020/C-Sharp-UWP-Fourth-Year/blob/master/Readme_Images/Edit_Enabled.png" height="473" width="600"/>
 
 
 #### Main Page 
